@@ -1,0 +1,2936 @@
+{
+  "dimension": 3,
+  "valueNumber": 10,
+  "agents": [
+    {
+      "no": 0,
+      "name": "0",
+      "reservationValue": 17,
+      "constraints": [
+        {
+          "no": 0,
+          "cardinality": 1,
+          "utility": 155,
+          "minimum": {
+            "1": 3
+          },
+          "maximum": {
+            "1": 5
+          }
+        },
+        {
+          "no": 1,
+          "cardinality": 1,
+          "utility": 195,
+          "minimum": {
+            "1": 0
+          },
+          "maximum": {
+            "1": 9
+          }
+        },
+        {
+          "no": 2,
+          "cardinality": 1,
+          "utility": 101,
+          "minimum": {
+            "1": 0
+          },
+          "maximum": {
+            "1": 6
+          }
+        },
+        {
+          "no": 3,
+          "cardinality": 1,
+          "utility": 184,
+          "minimum": {
+            "2": 6
+          },
+          "maximum": {
+            "2": 9
+          }
+        },
+        {
+          "no": 4,
+          "cardinality": 1,
+          "utility": 134,
+          "minimum": {
+            "0": 0
+          },
+          "maximum": {
+            "0": 9
+          }
+        },
+        {
+          "no": 5,
+          "cardinality": 1,
+          "utility": 161,
+          "minimum": {
+            "0": 0
+          },
+          "maximum": {
+            "0": 5
+          }
+        },
+        {
+          "no": 6,
+          "cardinality": 2,
+          "utility": 277,
+          "minimum": {
+            "0": 0,
+            "1": 1
+          },
+          "maximum": {
+            "0": 6,
+            "1": 7
+          }
+        },
+        {
+          "no": 7,
+          "cardinality": 2,
+          "utility": 299,
+          "minimum": {
+            "0": 0,
+            "1": 0
+          },
+          "maximum": {
+            "0": 9,
+            "1": 9
+          }
+        },
+        {
+          "no": 8,
+          "cardinality": 2,
+          "utility": 217,
+          "minimum": {
+            "0": 6,
+            "2": 5
+          },
+          "maximum": {
+            "0": 9,
+            "2": 9
+          }
+        },
+        {
+          "no": 9,
+          "cardinality": 2,
+          "utility": 258,
+          "minimum": {
+            "1": 0,
+            "2": 0
+          },
+          "maximum": {
+            "1": 6,
+            "2": 9
+          }
+        },
+        {
+          "no": 10,
+          "cardinality": 2,
+          "utility": 288,
+          "minimum": {
+            "0": 0,
+            "1": 0
+          },
+          "maximum": {
+            "0": 9,
+            "1": 9
+          }
+        },
+        {
+          "no": 11,
+          "cardinality": 2,
+          "utility": 222,
+          "minimum": {
+            "0": 0,
+            "1": 0
+          },
+          "maximum": {
+            "0": 9,
+            "1": 9
+          }
+        },
+        {
+          "no": 12,
+          "cardinality": 2,
+          "utility": 183,
+          "minimum": {
+            "0": 0,
+            "2": 3
+          },
+          "maximum": {
+            "0": 9,
+            "2": 9
+          }
+        },
+        {
+          "no": 13,
+          "cardinality": 2,
+          "utility": 162,
+          "minimum": {
+            "1": 0,
+            "2": 0
+          },
+          "maximum": {
+            "1": 8,
+            "2": 9
+          }
+        },
+        {
+          "no": 14,
+          "cardinality": 2,
+          "utility": 222,
+          "minimum": {
+            "1": 0,
+            "2": 3
+          },
+          "maximum": {
+            "1": 9,
+            "2": 9
+          }
+        },
+        {
+          "no": 15,
+          "cardinality": 2,
+          "utility": 243,
+          "minimum": {
+            "0": 3,
+            "2": 0
+          },
+          "maximum": {
+            "0": 5,
+            "2": 9
+          }
+        },
+        {
+          "no": 16,
+          "cardinality": 3,
+          "utility": 383,
+          "minimum": {
+            "0": 6,
+            "1": 0,
+            "2": 0
+          },
+          "maximum": {
+            "0": 8,
+            "1": 9,
+            "2": 2
+          }
+        },
+        {
+          "no": 17,
+          "cardinality": 3,
+          "utility": 245,
+          "minimum": {
+            "0": 0,
+            "1": 0,
+            "2": 0
+          },
+          "maximum": {
+            "0": 9,
+            "1": 9,
+            "2": 5
+          }
+        },
+        {
+          "no": 18,
+          "cardinality": 3,
+          "utility": 283,
+          "minimum": {
+            "0": 0,
+            "1": 0,
+            "2": 3
+          },
+          "maximum": {
+            "0": 9,
+            "1": 9,
+            "2": 9
+          }
+        },
+        {
+          "no": 19,
+          "cardinality": 3,
+          "utility": 314,
+          "minimum": {
+            "0": 1,
+            "1": 0,
+            "2": 1
+          },
+          "maximum": {
+            "0": 5,
+            "1": 9,
+            "2": 9
+          }
+        },
+        {
+          "no": 20,
+          "cardinality": 3,
+          "utility": 157,
+          "minimum": {
+            "0": 0,
+            "1": 0,
+            "2": 5
+          },
+          "maximum": {
+            "0": 6,
+            "1": 9,
+            "2": 9
+          }
+        },
+        {
+          "no": 21,
+          "cardinality": 3,
+          "utility": 126,
+          "minimum": {
+            "0": 1,
+            "1": 0,
+            "2": 3
+          },
+          "maximum": {
+            "0": 5,
+            "1": 8,
+            "2": 9
+          }
+        }
+      ]
+    },
+    {
+      "no": 1,
+      "name": "1",
+      "reservationValue": 12,
+      "constraints": [
+        {
+          "no": 0,
+          "cardinality": 1,
+          "utility": 182,
+          "minimum": {
+            "2": 0
+          },
+          "maximum": {
+            "2": 9
+          }
+        },
+        {
+          "no": 1,
+          "cardinality": 1,
+          "utility": 146,
+          "minimum": {
+            "1": 1
+          },
+          "maximum": {
+            "1": 3
+          }
+        },
+        {
+          "no": 2,
+          "cardinality": 1,
+          "utility": 130,
+          "minimum": {
+            "1": 0
+          },
+          "maximum": {
+            "1": 9
+          }
+        },
+        {
+          "no": 3,
+          "cardinality": 1,
+          "utility": 166,
+          "minimum": {
+            "2": 6
+          },
+          "maximum": {
+            "2": 8
+          }
+        },
+        {
+          "no": 4,
+          "cardinality": 1,
+          "utility": 145,
+          "minimum": {
+            "2": 3
+          },
+          "maximum": {
+            "2": 9
+          }
+        },
+        {
+          "no": 5,
+          "cardinality": 1,
+          "utility": 104,
+          "minimum": {
+            "1": 0
+          },
+          "maximum": {
+            "1": 9
+          }
+        },
+        {
+          "no": 6,
+          "cardinality": 2,
+          "utility": 202,
+          "minimum": {
+            "1": 4,
+            "2": 1
+          },
+          "maximum": {
+            "1": 9,
+            "2": 9
+          }
+        },
+        {
+          "no": 7,
+          "cardinality": 2,
+          "utility": 214,
+          "minimum": {
+            "1": 0,
+            "2": 0
+          },
+          "maximum": {
+            "1": 9,
+            "2": 9
+          }
+        },
+        {
+          "no": 8,
+          "cardinality": 2,
+          "utility": 199,
+          "minimum": {
+            "0": 2,
+            "1": 0
+          },
+          "maximum": {
+            "0": 4,
+            "1": 9
+          }
+        },
+        {
+          "no": 9,
+          "cardinality": 2,
+          "utility": 140,
+          "minimum": {
+            "0": 1,
+            "1": 0
+          },
+          "maximum": {
+            "0": 5,
+            "1": 9
+          }
+        },
+        {
+          "no": 10,
+          "cardinality": 2,
+          "utility": 104,
+          "minimum": {
+            "0": 1,
+            "2": 5
+          },
+          "maximum": {
+            "0": 7,
+            "2": 9
+          }
+        },
+        {
+          "no": 11,
+          "cardinality": 2,
+          "utility": 155,
+          "minimum": {
+            "0": 0,
+            "2": 0
+          },
+          "maximum": {
+            "0": 9,
+            "2": 9
+          }
+        },
+        {
+          "no": 12,
+          "cardinality": 2,
+          "utility": 274,
+          "minimum": {
+            "1": 4,
+            "2": 4
+          },
+          "maximum": {
+            "1": 8,
+            "2": 8
+          }
+        },
+        {
+          "no": 13,
+          "cardinality": 2,
+          "utility": 216,
+          "minimum": {
+            "0": 0,
+            "1": 0
+          },
+          "maximum": {
+            "0": 9,
+            "1": 8
+          }
+        },
+        {
+          "no": 14,
+          "cardinality": 2,
+          "utility": 223,
+          "minimum": {
+            "1": 1,
+            "2": 1
+          },
+          "maximum": {
+            "1": 5,
+            "2": 9
+          }
+        },
+        {
+          "no": 15,
+          "cardinality": 2,
+          "utility": 142,
+          "minimum": {
+            "0": 0,
+            "1": 0
+          },
+          "maximum": {
+            "0": 9,
+            "1": 9
+          }
+        },
+        {
+          "no": 16,
+          "cardinality": 3,
+          "utility": 350,
+          "minimum": {
+            "0": 2,
+            "1": 0,
+            "2": 0
+          },
+          "maximum": {
+            "0": 9,
+            "1": 9,
+            "2": 9
+          }
+        },
+        {
+          "no": 17,
+          "cardinality": 3,
+          "utility": 188,
+          "minimum": {
+            "0": 0,
+            "1": 1,
+            "2": 6
+          },
+          "maximum": {
+            "0": 7,
+            "1": 3,
+            "2": 9
+          }
+        },
+        {
+          "no": 18,
+          "cardinality": 3,
+          "utility": 384,
+          "minimum": {
+            "0": 0,
+            "1": 0,
+            "2": 0
+          },
+          "maximum": {
+            "0": 9,
+            "1": 5,
+            "2": 9
+          }
+        },
+        {
+          "no": 19,
+          "cardinality": 3,
+          "utility": 239,
+          "minimum": {
+            "0": 0,
+            "1": 0,
+            "2": 4
+          },
+          "maximum": {
+            "0": 9,
+            "1": 5,
+            "2": 9
+          }
+        },
+        {
+          "no": 20,
+          "cardinality": 3,
+          "utility": 316,
+          "minimum": {
+            "0": 0,
+            "1": 0,
+            "2": 1
+          },
+          "maximum": {
+            "0": 9,
+            "1": 4,
+            "2": 9
+          }
+        },
+        {
+          "no": 21,
+          "cardinality": 3,
+          "utility": 352,
+          "minimum": {
+            "0": 0,
+            "1": 1,
+            "2": 2
+          },
+          "maximum": {
+            "0": 9,
+            "1": 3,
+            "2": 9
+          }
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "name": "2",
+      "reservationValue": 6,
+      "constraints": [
+        {
+          "no": 0,
+          "cardinality": 1,
+          "utility": 159,
+          "minimum": {
+            "2": 1
+          },
+          "maximum": {
+            "2": 9
+          }
+        },
+        {
+          "no": 1,
+          "cardinality": 1,
+          "utility": 196,
+          "minimum": {
+            "1": 0
+          },
+          "maximum": {
+            "1": 9
+          }
+        },
+        {
+          "no": 2,
+          "cardinality": 1,
+          "utility": 129,
+          "minimum": {
+            "0": 0
+          },
+          "maximum": {
+            "0": 9
+          }
+        },
+        {
+          "no": 3,
+          "cardinality": 1,
+          "utility": 167,
+          "minimum": {
+            "0": 0
+          },
+          "maximum": {
+            "0": 8
+          }
+        },
+        {
+          "no": 4,
+          "cardinality": 1,
+          "utility": 144,
+          "minimum": {
+            "2": 0
+          },
+          "maximum": {
+            "2": 9
+          }
+        },
+        {
+          "no": 5,
+          "cardinality": 1,
+          "utility": 180,
+          "minimum": {
+            "0": 2
+          },
+          "maximum": {
+            "0": 4
+          }
+        },
+        {
+          "no": 6,
+          "cardinality": 2,
+          "utility": 107,
+          "minimum": {
+            "1": 0,
+            "2": 1
+          },
+          "maximum": {
+            "1": 9,
+            "2": 9
+          }
+        },
+        {
+          "no": 7,
+          "cardinality": 2,
+          "utility": 251,
+          "minimum": {
+            "0": 6,
+            "1": 0
+          },
+          "maximum": {
+            "0": 9,
+            "1": 9
+          }
+        },
+        {
+          "no": 8,
+          "cardinality": 2,
+          "utility": 211,
+          "minimum": {
+            "0": 4,
+            "2": 7
+          },
+          "maximum": {
+            "0": 9,
+            "2": 9
+          }
+        },
+        {
+          "no": 9,
+          "cardinality": 2,
+          "utility": 124,
+          "minimum": {
+            "1": 0,
+            "2": 3
+          },
+          "maximum": {
+            "1": 7,
+            "2": 9
+          }
+        },
+        {
+          "no": 10,
+          "cardinality": 2,
+          "utility": 133,
+          "minimum": {
+            "0": 1,
+            "1": 0
+          },
+          "maximum": {
+            "0": 5,
+            "1": 5
+          }
+        },
+        {
+          "no": 11,
+          "cardinality": 2,
+          "utility": 292,
+          "minimum": {
+            "0": 0,
+            "1": 1
+          },
+          "maximum": {
+            "0": 9,
+            "1": 3
+          }
+        },
+        {
+          "no": 12,
+          "cardinality": 2,
+          "utility": 276,
+          "minimum": {
+            "1": 0,
+            "2": 3
+          },
+          "maximum": {
+            "1": 9,
+            "2": 9
+          }
+        },
+        {
+          "no": 13,
+          "cardinality": 2,
+          "utility": 178,
+          "minimum": {
+            "1": 0,
+            "2": 7
+          },
+          "maximum": {
+            "1": 8,
+            "2": 9
+          }
+        },
+        {
+          "no": 14,
+          "cardinality": 2,
+          "utility": 183,
+          "minimum": {
+            "1": 0,
+            "2": 5
+          },
+          "maximum": {
+            "1": 7,
+            "2": 9
+          }
+        },
+        {
+          "no": 15,
+          "cardinality": 2,
+          "utility": 293,
+          "minimum": {
+            "0": 4,
+            "2": 0
+          },
+          "maximum": {
+            "0": 9,
+            "2": 8
+          }
+        },
+        {
+          "no": 16,
+          "cardinality": 3,
+          "utility": 311,
+          "minimum": {
+            "0": 0,
+            "1": 0,
+            "2": 0
+          },
+          "maximum": {
+            "0": 6,
+            "1": 6,
+            "2": 8
+          }
+        },
+        {
+          "no": 17,
+          "cardinality": 3,
+          "utility": 373,
+          "minimum": {
+            "0": 0,
+            "1": 0,
+            "2": 5
+          },
+          "maximum": {
+            "0": 9,
+            "1": 9,
+            "2": 9
+          }
+        },
+        {
+          "no": 18,
+          "cardinality": 3,
+          "utility": 388,
+          "minimum": {
+            "0": 2,
+            "1": 0,
+            "2": 0
+          },
+          "maximum": {
+            "0": 4,
+            "1": 7,
+            "2": 9
+          }
+        },
+        {
+          "no": 19,
+          "cardinality": 3,
+          "utility": 377,
+          "minimum": {
+            "0": 0,
+            "1": 2,
+            "2": 0
+          },
+          "maximum": {
+            "0": 9,
+            "1": 9,
+            "2": 3
+          }
+        },
+        {
+          "no": 20,
+          "cardinality": 3,
+          "utility": 327,
+          "minimum": {
+            "0": 0,
+            "1": 0,
+            "2": 1
+          },
+          "maximum": {
+            "0": 9,
+            "1": 9,
+            "2": 3
+          }
+        },
+        {
+          "no": 21,
+          "cardinality": 3,
+          "utility": 261,
+          "minimum": {
+            "0": 0,
+            "1": 0,
+            "2": 4
+          },
+          "maximum": {
+            "0": 8,
+            "1": 4,
+            "2": 9
+          }
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "name": "3",
+      "reservationValue": 30,
+      "constraints": [
+        {
+          "no": 0,
+          "cardinality": 1,
+          "utility": 165,
+          "minimum": {
+            "0": 2
+          },
+          "maximum": {
+            "0": 6
+          }
+        },
+        {
+          "no": 1,
+          "cardinality": 1,
+          "utility": 140,
+          "minimum": {
+            "0": 1
+          },
+          "maximum": {
+            "0": 7
+          }
+        },
+        {
+          "no": 2,
+          "cardinality": 1,
+          "utility": 143,
+          "minimum": {
+            "1": 4
+          },
+          "maximum": {
+            "1": 9
+          }
+        },
+        {
+          "no": 3,
+          "cardinality": 1,
+          "utility": 137,
+          "minimum": {
+            "0": 0
+          },
+          "maximum": {
+            "0": 8
+          }
+        },
+        {
+          "no": 4,
+          "cardinality": 1,
+          "utility": 149,
+          "minimum": {
+            "2": 0
+          },
+          "maximum": {
+            "2": 8
+          }
+        },
+        {
+          "no": 5,
+          "cardinality": 1,
+          "utility": 143,
+          "minimum": {
+            "0": 0
+          },
+          "maximum": {
+            "0": 4
+          }
+        },
+        {
+          "no": 6,
+          "cardinality": 2,
+          "utility": 102,
+          "minimum": {
+            "0": 0,
+            "1": 0
+          },
+          "maximum": {
+            "0": 5,
+            "1": 8
+          }
+        },
+        {
+          "no": 7,
+          "cardinality": 2,
+          "utility": 283,
+          "minimum": {
+            "0": 0,
+            "2": 1
+          },
+          "maximum": {
+            "0": 9,
+            "2": 9
+          }
+        },
+        {
+          "no": 8,
+          "cardinality": 2,
+          "utility": 271,
+          "minimum": {
+            "0": 1,
+            "1": 0
+          },
+          "maximum": {
+            "0": 7,
+            "1": 4
+          }
+        },
+        {
+          "no": 9,
+          "cardinality": 2,
+          "utility": 101,
+          "minimum": {
+            "1": 0,
+            "2": 6
+          },
+          "maximum": {
+            "1": 6,
+            "2": 9
+          }
+        },
+        {
+          "no": 10,
+          "cardinality": 2,
+          "utility": 192,
+          "minimum": {
+            "0": 1,
+            "1": 1
+          },
+          "maximum": {
+            "0": 7,
+            "1": 3
+          }
+        },
+        {
+          "no": 11,
+          "cardinality": 2,
+          "utility": 155,
+          "minimum": {
+            "0": 3,
+            "2": 2
+          },
+          "maximum": {
+            "0": 5,
+            "2": 9
+          }
+        },
+        {
+          "no": 12,
+          "cardinality": 2,
+          "utility": 288,
+          "minimum": {
+            "0": 0,
+            "2": 7
+          },
+          "maximum": {
+            "0": 9,
+            "2": 9
+          }
+        },
+        {
+          "no": 13,
+          "cardinality": 2,
+          "utility": 277,
+          "minimum": {
+            "0": 0,
+            "2": 0
+          },
+          "maximum": {
+            "0": 9,
+            "2": 9
+          }
+        },
+        {
+          "no": 14,
+          "cardinality": 2,
+          "utility": 179,
+          "minimum": {
+            "0": 2,
+            "2": 0
+          },
+          "maximum": {
+            "0": 4,
+            "2": 9
+          }
+        },
+        {
+          "no": 15,
+          "cardinality": 2,
+          "utility": 293,
+          "minimum": {
+            "1": 0,
+            "2": 1
+          },
+          "maximum": {
+            "1": 9,
+            "2": 9
+          }
+        },
+        {
+          "no": 16,
+          "cardinality": 3,
+          "utility": 177,
+          "minimum": {
+            "0": 0,
+            "1": 0,
+            "2": 5
+          },
+          "maximum": {
+            "0": 4,
+            "1": 6,
+            "2": 9
+          }
+        },
+        {
+          "no": 17,
+          "cardinality": 3,
+          "utility": 250,
+          "minimum": {
+            "0": 0,
+            "1": 0,
+            "2": 3
+          },
+          "maximum": {
+            "0": 9,
+            "1": 8,
+            "2": 9
+          }
+        },
+        {
+          "no": 18,
+          "cardinality": 3,
+          "utility": 157,
+          "minimum": {
+            "0": 0,
+            "1": 0,
+            "2": 5
+          },
+          "maximum": {
+            "0": 9,
+            "1": 9,
+            "2": 9
+          }
+        },
+        {
+          "no": 19,
+          "cardinality": 3,
+          "utility": 231,
+          "minimum": {
+            "0": 0,
+            "1": 0,
+            "2": 6
+          },
+          "maximum": {
+            "0": 8,
+            "1": 3,
+            "2": 9
+          }
+        },
+        {
+          "no": 20,
+          "cardinality": 3,
+          "utility": 367,
+          "minimum": {
+            "0": 0,
+            "1": 0,
+            "2": 0
+          },
+          "maximum": {
+            "0": 9,
+            "1": 5,
+            "2": 9
+          }
+        },
+        {
+          "no": 21,
+          "cardinality": 3,
+          "utility": 237,
+          "minimum": {
+            "0": 0,
+            "1": 0,
+            "2": 0
+          },
+          "maximum": {
+            "0": 9,
+            "1": 2,
+            "2": 4
+          }
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "name": "4",
+      "reservationValue": 7,
+      "constraints": [
+        {
+          "no": 0,
+          "cardinality": 1,
+          "utility": 121,
+          "minimum": {
+            "1": 0
+          },
+          "maximum": {
+            "1": 9
+          }
+        },
+        {
+          "no": 1,
+          "cardinality": 1,
+          "utility": 101,
+          "minimum": {
+            "1": 0
+          },
+          "maximum": {
+            "1": 6
+          }
+        },
+        {
+          "no": 2,
+          "cardinality": 1,
+          "utility": 136,
+          "minimum": {
+            "2": 0
+          },
+          "maximum": {
+            "2": 9
+          }
+        },
+        {
+          "no": 3,
+          "cardinality": 1,
+          "utility": 158,
+          "minimum": {
+            "0": 4
+          },
+          "maximum": {
+            "0": 9
+          }
+        },
+        {
+          "no": 4,
+          "cardinality": 1,
+          "utility": 127,
+          "minimum": {
+            "1": 0
+          },
+          "maximum": {
+            "1": 9
+          }
+        },
+        {
+          "no": 5,
+          "cardinality": 1,
+          "utility": 189,
+          "minimum": {
+            "2": 0
+          },
+          "maximum": {
+            "2": 9
+          }
+        },
+        {
+          "no": 6,
+          "cardinality": 2,
+          "utility": 169,
+          "minimum": {
+            "0": 0,
+            "1": 2
+          },
+          "maximum": {
+            "0": 5,
+            "1": 4
+          }
+        },
+        {
+          "no": 7,
+          "cardinality": 2,
+          "utility": 297,
+          "minimum": {
+            "0": 0,
+            "2": 4
+          },
+          "maximum": {
+            "0": 9,
+            "2": 9
+          }
+        },
+        {
+          "no": 8,
+          "cardinality": 2,
+          "utility": 260,
+          "minimum": {
+            "1": 0,
+            "2": 2
+          },
+          "maximum": {
+            "1": 8,
+            "2": 4
+          }
+        },
+        {
+          "no": 9,
+          "cardinality": 2,
+          "utility": 209,
+          "minimum": {
+            "1": 0,
+            "2": 4
+          },
+          "maximum": {
+            "1": 9,
+            "2": 9
+          }
+        },
+        {
+          "no": 10,
+          "cardinality": 2,
+          "utility": 157,
+          "minimum": {
+            "0": 0,
+            "1": 0
+          },
+          "maximum": {
+            "0": 8,
+            "1": 9
+          }
+        },
+        {
+          "no": 11,
+          "cardinality": 2,
+          "utility": 216,
+          "minimum": {
+            "0": 0,
+            "1": 0
+          },
+          "maximum": {
+            "0": 7,
+            "1": 9
+          }
+        },
+        {
+          "no": 12,
+          "cardinality": 2,
+          "utility": 198,
+          "minimum": {
+            "0": 0,
+            "2": 1
+          },
+          "maximum": {
+            "0": 9,
+            "2": 9
+          }
+        },
+        {
+          "no": 13,
+          "cardinality": 2,
+          "utility": 208,
+          "minimum": {
+            "1": 2,
+            "2": 0
+          },
+          "maximum": {
+            "1": 9,
+            "2": 8
+          }
+        },
+        {
+          "no": 14,
+          "cardinality": 2,
+          "utility": 265,
+          "minimum": {
+            "0": 0,
+            "2": 0
+          },
+          "maximum": {
+            "0": 9,
+            "2": 9
+          }
+        },
+        {
+          "no": 15,
+          "cardinality": 2,
+          "utility": 236,
+          "minimum": {
+            "0": 0,
+            "2": 5
+          },
+          "maximum": {
+            "0": 9,
+            "2": 9
+          }
+        },
+        {
+          "no": 16,
+          "cardinality": 3,
+          "utility": 364,
+          "minimum": {
+            "0": 0,
+            "1": 0,
+            "2": 4
+          },
+          "maximum": {
+            "0": 9,
+            "1": 7,
+            "2": 9
+          }
+        },
+        {
+          "no": 17,
+          "cardinality": 3,
+          "utility": 175,
+          "minimum": {
+            "0": 0,
+            "1": 0,
+            "2": 5
+          },
+          "maximum": {
+            "0": 9,
+            "1": 5,
+            "2": 9
+          }
+        },
+        {
+          "no": 18,
+          "cardinality": 3,
+          "utility": 287,
+          "minimum": {
+            "0": 0,
+            "1": 0,
+            "2": 6
+          },
+          "maximum": {
+            "0": 9,
+            "1": 5,
+            "2": 9
+          }
+        },
+        {
+          "no": 19,
+          "cardinality": 3,
+          "utility": 142,
+          "minimum": {
+            "0": 0,
+            "1": 0,
+            "2": 0
+          },
+          "maximum": {
+            "0": 9,
+            "1": 3,
+            "2": 9
+          }
+        },
+        {
+          "no": 20,
+          "cardinality": 3,
+          "utility": 194,
+          "minimum": {
+            "0": 1,
+            "1": 0,
+            "2": 0
+          },
+          "maximum": {
+            "0": 7,
+            "1": 9,
+            "2": 9
+          }
+        },
+        {
+          "no": 21,
+          "cardinality": 3,
+          "utility": 278,
+          "minimum": {
+            "0": 0,
+            "1": 0,
+            "2": 0
+          },
+          "maximum": {
+            "0": 8,
+            "1": 9,
+            "2": 9
+          }
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "name": "5",
+      "reservationValue": 7,
+      "constraints": [
+        {
+          "no": 0,
+          "cardinality": 1,
+          "utility": 186,
+          "minimum": {
+            "2": 0
+          },
+          "maximum": {
+            "2": 9
+          }
+        },
+        {
+          "no": 1,
+          "cardinality": 1,
+          "utility": 193,
+          "minimum": {
+            "1": 0
+          },
+          "maximum": {
+            "1": 2
+          }
+        },
+        {
+          "no": 2,
+          "cardinality": 1,
+          "utility": 107,
+          "minimum": {
+            "0": 0
+          },
+          "maximum": {
+            "0": 8
+          }
+        },
+        {
+          "no": 3,
+          "cardinality": 1,
+          "utility": 109,
+          "minimum": {
+            "2": 0
+          },
+          "maximum": {
+            "2": 9
+          }
+        },
+        {
+          "no": 4,
+          "cardinality": 1,
+          "utility": 189,
+          "minimum": {
+            "1": 0
+          },
+          "maximum": {
+            "1": 8
+          }
+        },
+        {
+          "no": 5,
+          "cardinality": 1,
+          "utility": 193,
+          "minimum": {
+            "0": 0
+          },
+          "maximum": {
+            "0": 9
+          }
+        },
+        {
+          "no": 6,
+          "cardinality": 2,
+          "utility": 166,
+          "minimum": {
+            "0": 0,
+            "1": 0
+          },
+          "maximum": {
+            "0": 8,
+            "1": 8
+          }
+        },
+        {
+          "no": 7,
+          "cardinality": 2,
+          "utility": 108,
+          "minimum": {
+            "0": 0,
+            "2": 0
+          },
+          "maximum": {
+            "0": 9,
+            "2": 6
+          }
+        },
+        {
+          "no": 8,
+          "cardinality": 2,
+          "utility": 247,
+          "minimum": {
+            "1": 0,
+            "2": 7
+          },
+          "maximum": {
+            "1": 9,
+            "2": 9
+          }
+        },
+        {
+          "no": 9,
+          "cardinality": 2,
+          "utility": 275,
+          "minimum": {
+            "0": 0,
+            "2": 7
+          },
+          "maximum": {
+            "0": 9,
+            "2": 9
+          }
+        },
+        {
+          "no": 10,
+          "cardinality": 2,
+          "utility": 132,
+          "minimum": {
+            "1": 6,
+            "2": 5
+          },
+          "maximum": {
+            "1": 9,
+            "2": 9
+          }
+        },
+        {
+          "no": 11,
+          "cardinality": 2,
+          "utility": 167,
+          "minimum": {
+            "0": 1,
+            "1": 0
+          },
+          "maximum": {
+            "0": 7,
+            "1": 9
+          }
+        },
+        {
+          "no": 12,
+          "cardinality": 2,
+          "utility": 272,
+          "minimum": {
+            "0": 0,
+            "1": 0
+          },
+          "maximum": {
+            "0": 9,
+            "1": 9
+          }
+        },
+        {
+          "no": 13,
+          "cardinality": 2,
+          "utility": 165,
+          "minimum": {
+            "1": 1,
+            "2": 2
+          },
+          "maximum": {
+            "1": 3,
+            "2": 9
+          }
+        },
+        {
+          "no": 14,
+          "cardinality": 2,
+          "utility": 255,
+          "minimum": {
+            "1": 1,
+            "2": 0
+          },
+          "maximum": {
+            "1": 3,
+            "2": 9
+          }
+        },
+        {
+          "no": 15,
+          "cardinality": 2,
+          "utility": 135,
+          "minimum": {
+            "1": 0,
+            "2": 1
+          },
+          "maximum": {
+            "1": 9,
+            "2": 9
+          }
+        },
+        {
+          "no": 16,
+          "cardinality": 3,
+          "utility": 170,
+          "minimum": {
+            "0": 1,
+            "1": 3,
+            "2": 0
+          },
+          "maximum": {
+            "0": 9,
+            "1": 9,
+            "2": 9
+          }
+        },
+        {
+          "no": 17,
+          "cardinality": 3,
+          "utility": 144,
+          "minimum": {
+            "0": 0,
+            "1": 0,
+            "2": 5
+          },
+          "maximum": {
+            "0": 9,
+            "1": 9,
+            "2": 9
+          }
+        },
+        {
+          "no": 18,
+          "cardinality": 3,
+          "utility": 388,
+          "minimum": {
+            "0": 0,
+            "1": 0,
+            "2": 0
+          },
+          "maximum": {
+            "0": 9,
+            "1": 9,
+            "2": 9
+          }
+        },
+        {
+          "no": 19,
+          "cardinality": 3,
+          "utility": 252,
+          "minimum": {
+            "0": 0,
+            "1": 0,
+            "2": 0
+          },
+          "maximum": {
+            "0": 8,
+            "1": 9,
+            "2": 9
+          }
+        },
+        {
+          "no": 20,
+          "cardinality": 3,
+          "utility": 339,
+          "minimum": {
+            "0": 0,
+            "1": 0,
+            "2": 5
+          },
+          "maximum": {
+            "0": 9,
+            "1": 5,
+            "2": 9
+          }
+        },
+        {
+          "no": 21,
+          "cardinality": 3,
+          "utility": 191,
+          "minimum": {
+            "0": 0,
+            "1": 0,
+            "2": 0
+          },
+          "maximum": {
+            "0": 9,
+            "1": 9,
+            "2": 9
+          }
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "name": "6",
+      "reservationValue": 1,
+      "constraints": [
+        {
+          "no": 0,
+          "cardinality": 1,
+          "utility": 141,
+          "minimum": {
+            "1": 0
+          },
+          "maximum": {
+            "1": 5
+          }
+        },
+        {
+          "no": 1,
+          "cardinality": 1,
+          "utility": 177,
+          "minimum": {
+            "0": 0
+          },
+          "maximum": {
+            "0": 9
+          }
+        },
+        {
+          "no": 2,
+          "cardinality": 1,
+          "utility": 151,
+          "minimum": {
+            "2": 4
+          },
+          "maximum": {
+            "2": 9
+          }
+        },
+        {
+          "no": 3,
+          "cardinality": 1,
+          "utility": 147,
+          "minimum": {
+            "1": 0
+          },
+          "maximum": {
+            "1": 7
+          }
+        },
+        {
+          "no": 4,
+          "cardinality": 1,
+          "utility": 146,
+          "minimum": {
+            "1": 0
+          },
+          "maximum": {
+            "1": 6
+          }
+        },
+        {
+          "no": 5,
+          "cardinality": 1,
+          "utility": 120,
+          "minimum": {
+            "2": 6
+          },
+          "maximum": {
+            "2": 9
+          }
+        },
+        {
+          "no": 6,
+          "cardinality": 2,
+          "utility": 206,
+          "minimum": {
+            "0": 4,
+            "1": 0
+          },
+          "maximum": {
+            "0": 9,
+            "1": 7
+          }
+        },
+        {
+          "no": 7,
+          "cardinality": 2,
+          "utility": 253,
+          "minimum": {
+            "0": 2,
+            "1": 0
+          },
+          "maximum": {
+            "0": 6,
+            "1": 3
+          }
+        },
+        {
+          "no": 8,
+          "cardinality": 2,
+          "utility": 120,
+          "minimum": {
+            "1": 0,
+            "2": 1
+          },
+          "maximum": {
+            "1": 9,
+            "2": 9
+          }
+        },
+        {
+          "no": 9,
+          "cardinality": 2,
+          "utility": 159,
+          "minimum": {
+            "1": 1,
+            "2": 6
+          },
+          "maximum": {
+            "1": 3,
+            "2": 9
+          }
+        },
+        {
+          "no": 10,
+          "cardinality": 2,
+          "utility": 124,
+          "minimum": {
+            "0": 1,
+            "1": 3
+          },
+          "maximum": {
+            "0": 9,
+            "1": 9
+          }
+        },
+        {
+          "no": 11,
+          "cardinality": 2,
+          "utility": 297,
+          "minimum": {
+            "0": 0,
+            "1": 0
+          },
+          "maximum": {
+            "0": 8,
+            "1": 9
+          }
+        },
+        {
+          "no": 12,
+          "cardinality": 2,
+          "utility": 265,
+          "minimum": {
+            "0": 0,
+            "1": 0
+          },
+          "maximum": {
+            "0": 9,
+            "1": 2
+          }
+        },
+        {
+          "no": 13,
+          "cardinality": 2,
+          "utility": 210,
+          "minimum": {
+            "0": 0,
+            "2": 0
+          },
+          "maximum": {
+            "0": 9,
+            "2": 5
+          }
+        },
+        {
+          "no": 14,
+          "cardinality": 2,
+          "utility": 167,
+          "minimum": {
+            "0": 0,
+            "2": 5
+          },
+          "maximum": {
+            "0": 9,
+            "2": 9
+          }
+        },
+        {
+          "no": 15,
+          "cardinality": 2,
+          "utility": 224,
+          "minimum": {
+            "1": 3,
+            "2": 0
+          },
+          "maximum": {
+            "1": 7,
+            "2": 9
+          }
+        },
+        {
+          "no": 16,
+          "cardinality": 3,
+          "utility": 347,
+          "minimum": {
+            "0": 0,
+            "1": 0,
+            "2": 5
+          },
+          "maximum": {
+            "0": 8,
+            "1": 7,
+            "2": 9
+          }
+        },
+        {
+          "no": 17,
+          "cardinality": 3,
+          "utility": 297,
+          "minimum": {
+            "0": 0,
+            "1": 0,
+            "2": 1
+          },
+          "maximum": {
+            "0": 9,
+            "1": 9,
+            "2": 9
+          }
+        },
+        {
+          "no": 18,
+          "cardinality": 3,
+          "utility": 366,
+          "minimum": {
+            "0": 0,
+            "1": 0,
+            "2": 0
+          },
+          "maximum": {
+            "0": 8,
+            "1": 9,
+            "2": 9
+          }
+        },
+        {
+          "no": 19,
+          "cardinality": 3,
+          "utility": 400,
+          "minimum": {
+            "0": 6,
+            "1": 7,
+            "2": 2
+          },
+          "maximum": {
+            "0": 9,
+            "1": 9,
+            "2": 9
+          }
+        },
+        {
+          "no": 20,
+          "cardinality": 3,
+          "utility": 160,
+          "minimum": {
+            "0": 0,
+            "1": 4,
+            "2": 0
+          },
+          "maximum": {
+            "0": 9,
+            "1": 8,
+            "2": 2
+          }
+        },
+        {
+          "no": 21,
+          "cardinality": 3,
+          "utility": 324,
+          "minimum": {
+            "0": 0,
+            "1": 1,
+            "2": 0
+          },
+          "maximum": {
+            "0": 8,
+            "1": 9,
+            "2": 9
+          }
+        }
+      ]
+    },
+    {
+      "no": 7,
+      "name": "7",
+      "reservationValue": 0,
+      "constraints": [
+        {
+          "no": 0,
+          "cardinality": 1,
+          "utility": 107,
+          "minimum": {
+            "1": 0
+          },
+          "maximum": {
+            "1": 9
+          }
+        },
+        {
+          "no": 1,
+          "cardinality": 1,
+          "utility": 165,
+          "minimum": {
+            "0": 0
+          },
+          "maximum": {
+            "0": 9
+          }
+        },
+        {
+          "no": 2,
+          "cardinality": 1,
+          "utility": 190,
+          "minimum": {
+            "0": 4
+          },
+          "maximum": {
+            "0": 8
+          }
+        },
+        {
+          "no": 3,
+          "cardinality": 1,
+          "utility": 133,
+          "minimum": {
+            "0": 3
+          },
+          "maximum": {
+            "0": 7
+          }
+        },
+        {
+          "no": 4,
+          "cardinality": 1,
+          "utility": 103,
+          "minimum": {
+            "0": 0
+          },
+          "maximum": {
+            "0": 9
+          }
+        },
+        {
+          "no": 5,
+          "cardinality": 1,
+          "utility": 116,
+          "minimum": {
+            "1": 0
+          },
+          "maximum": {
+            "1": 8
+          }
+        },
+        {
+          "no": 6,
+          "cardinality": 2,
+          "utility": 202,
+          "minimum": {
+            "1": 0,
+            "2": 6
+          },
+          "maximum": {
+            "1": 9,
+            "2": 9
+          }
+        },
+        {
+          "no": 7,
+          "cardinality": 2,
+          "utility": 248,
+          "minimum": {
+            "1": 0,
+            "2": 5
+          },
+          "maximum": {
+            "1": 9,
+            "2": 9
+          }
+        },
+        {
+          "no": 8,
+          "cardinality": 2,
+          "utility": 227,
+          "minimum": {
+            "0": 1,
+            "2": 1
+          },
+          "maximum": {
+            "0": 9,
+            "2": 9
+          }
+        },
+        {
+          "no": 9,
+          "cardinality": 2,
+          "utility": 280,
+          "minimum": {
+            "1": 0,
+            "2": 2
+          },
+          "maximum": {
+            "1": 2,
+            "2": 9
+          }
+        },
+        {
+          "no": 10,
+          "cardinality": 2,
+          "utility": 175,
+          "minimum": {
+            "1": 0,
+            "2": 4
+          },
+          "maximum": {
+            "1": 9,
+            "2": 9
+          }
+        },
+        {
+          "no": 11,
+          "cardinality": 2,
+          "utility": 104,
+          "minimum": {
+            "0": 3,
+            "2": 4
+          },
+          "maximum": {
+            "0": 9,
+            "2": 9
+          }
+        },
+        {
+          "no": 12,
+          "cardinality": 2,
+          "utility": 166,
+          "minimum": {
+            "0": 6,
+            "1": 0
+          },
+          "maximum": {
+            "0": 8,
+            "1": 9
+          }
+        },
+        {
+          "no": 13,
+          "cardinality": 2,
+          "utility": 133,
+          "minimum": {
+            "0": 0,
+            "2": 0
+          },
+          "maximum": {
+            "0": 9,
+            "2": 9
+          }
+        },
+        {
+          "no": 14,
+          "cardinality": 2,
+          "utility": 266,
+          "minimum": {
+            "0": 1,
+            "1": 0
+          },
+          "maximum": {
+            "0": 9,
+            "1": 9
+          }
+        },
+        {
+          "no": 15,
+          "cardinality": 2,
+          "utility": 136,
+          "minimum": {
+            "0": 6,
+            "2": 2
+          },
+          "maximum": {
+            "0": 9,
+            "2": 9
+          }
+        },
+        {
+          "no": 16,
+          "cardinality": 3,
+          "utility": 399,
+          "minimum": {
+            "0": 0,
+            "1": 0,
+            "2": 3
+          },
+          "maximum": {
+            "0": 9,
+            "1": 6,
+            "2": 9
+          }
+        },
+        {
+          "no": 17,
+          "cardinality": 3,
+          "utility": 284,
+          "minimum": {
+            "0": 0,
+            "1": 0,
+            "2": 0
+          },
+          "maximum": {
+            "0": 9,
+            "1": 6,
+            "2": 4
+          }
+        },
+        {
+          "no": 18,
+          "cardinality": 3,
+          "utility": 366,
+          "minimum": {
+            "0": 7,
+            "1": 0,
+            "2": 0
+          },
+          "maximum": {
+            "0": 9,
+            "1": 9,
+            "2": 9
+          }
+        },
+        {
+          "no": 19,
+          "cardinality": 3,
+          "utility": 143,
+          "minimum": {
+            "0": 0,
+            "1": 0,
+            "2": 2
+          },
+          "maximum": {
+            "0": 7,
+            "1": 9,
+            "2": 6
+          }
+        },
+        {
+          "no": 20,
+          "cardinality": 3,
+          "utility": 158,
+          "minimum": {
+            "0": 0,
+            "1": 0,
+            "2": 5
+          },
+          "maximum": {
+            "0": 9,
+            "1": 4,
+            "2": 9
+          }
+        },
+        {
+          "no": 21,
+          "cardinality": 3,
+          "utility": 377,
+          "minimum": {
+            "0": 4,
+            "1": 3,
+            "2": 0
+          },
+          "maximum": {
+            "0": 8,
+            "1": 9,
+            "2": 7
+          }
+        }
+      ]
+    },
+    {
+      "no": 8,
+      "name": "8",
+      "reservationValue": 30,
+      "constraints": [
+        {
+          "no": 0,
+          "cardinality": 1,
+          "utility": 120,
+          "minimum": {
+            "1": 0
+          },
+          "maximum": {
+            "1": 9
+          }
+        },
+        {
+          "no": 1,
+          "cardinality": 1,
+          "utility": 133,
+          "minimum": {
+            "2": 0
+          },
+          "maximum": {
+            "2": 4
+          }
+        },
+        {
+          "no": 2,
+          "cardinality": 1,
+          "utility": 149,
+          "minimum": {
+            "1": 0
+          },
+          "maximum": {
+            "1": 4
+          }
+        },
+        {
+          "no": 3,
+          "cardinality": 1,
+          "utility": 171,
+          "minimum": {
+            "1": 0
+          },
+          "maximum": {
+            "1": 9
+          }
+        },
+        {
+          "no": 4,
+          "cardinality": 1,
+          "utility": 140,
+          "minimum": {
+            "1": 0
+          },
+          "maximum": {
+            "1": 2
+          }
+        },
+        {
+          "no": 5,
+          "cardinality": 1,
+          "utility": 156,
+          "minimum": {
+            "2": 0
+          },
+          "maximum": {
+            "2": 9
+          }
+        },
+        {
+          "no": 6,
+          "cardinality": 2,
+          "utility": 138,
+          "minimum": {
+            "0": 2,
+            "2": 3
+          },
+          "maximum": {
+            "0": 8,
+            "2": 9
+          }
+        },
+        {
+          "no": 7,
+          "cardinality": 2,
+          "utility": 247,
+          "minimum": {
+            "0": 2,
+            "2": 0
+          },
+          "maximum": {
+            "0": 8,
+            "2": 9
+          }
+        },
+        {
+          "no": 8,
+          "cardinality": 2,
+          "utility": 198,
+          "minimum": {
+            "0": 0,
+            "1": 2
+          },
+          "maximum": {
+            "0": 9,
+            "1": 9
+          }
+        },
+        {
+          "no": 9,
+          "cardinality": 2,
+          "utility": 235,
+          "minimum": {
+            "0": 0,
+            "2": 0
+          },
+          "maximum": {
+            "0": 9,
+            "2": 9
+          }
+        },
+        {
+          "no": 10,
+          "cardinality": 2,
+          "utility": 291,
+          "minimum": {
+            "1": 0,
+            "2": 2
+          },
+          "maximum": {
+            "1": 9,
+            "2": 9
+          }
+        },
+        {
+          "no": 11,
+          "cardinality": 2,
+          "utility": 213,
+          "minimum": {
+            "1": 1,
+            "2": 0
+          },
+          "maximum": {
+            "1": 3,
+            "2": 9
+          }
+        },
+        {
+          "no": 12,
+          "cardinality": 2,
+          "utility": 284,
+          "minimum": {
+            "0": 0,
+            "1": 0
+          },
+          "maximum": {
+            "0": 9,
+            "1": 8
+          }
+        },
+        {
+          "no": 13,
+          "cardinality": 2,
+          "utility": 106,
+          "minimum": {
+            "1": 0,
+            "2": 5
+          },
+          "maximum": {
+            "1": 9,
+            "2": 9
+          }
+        },
+        {
+          "no": 14,
+          "cardinality": 2,
+          "utility": 232,
+          "minimum": {
+            "0": 0,
+            "2": 3
+          },
+          "maximum": {
+            "0": 9,
+            "2": 9
+          }
+        },
+        {
+          "no": 15,
+          "cardinality": 2,
+          "utility": 110,
+          "minimum": {
+            "0": 0,
+            "2": 0
+          },
+          "maximum": {
+            "0": 9,
+            "2": 9
+          }
+        },
+        {
+          "no": 16,
+          "cardinality": 3,
+          "utility": 134,
+          "minimum": {
+            "0": 4,
+            "1": 0,
+            "2": 0
+          },
+          "maximum": {
+            "0": 6,
+            "1": 9,
+            "2": 9
+          }
+        },
+        {
+          "no": 17,
+          "cardinality": 3,
+          "utility": 272,
+          "minimum": {
+            "0": 0,
+            "1": 0,
+            "2": 2
+          },
+          "maximum": {
+            "0": 9,
+            "1": 9,
+            "2": 9
+          }
+        },
+        {
+          "no": 18,
+          "cardinality": 3,
+          "utility": 381,
+          "minimum": {
+            "0": 0,
+            "1": 0,
+            "2": 5
+          },
+          "maximum": {
+            "0": 9,
+            "1": 9,
+            "2": 9
+          }
+        },
+        {
+          "no": 19,
+          "cardinality": 3,
+          "utility": 243,
+          "minimum": {
+            "0": 0,
+            "1": 0,
+            "2": 5
+          },
+          "maximum": {
+            "0": 9,
+            "1": 9,
+            "2": 7
+          }
+        },
+        {
+          "no": 20,
+          "cardinality": 3,
+          "utility": 225,
+          "minimum": {
+            "0": 0,
+            "1": 0,
+            "2": 0
+          },
+          "maximum": {
+            "0": 9,
+            "1": 9,
+            "2": 6
+          }
+        },
+        {
+          "no": 21,
+          "cardinality": 3,
+          "utility": 378,
+          "minimum": {
+            "0": 5,
+            "1": 0,
+            "2": 4
+          },
+          "maximum": {
+            "0": 7,
+            "1": 6,
+            "2": 9
+          }
+        }
+      ]
+    },
+    {
+      "no": 9,
+      "name": "9",
+      "reservationValue": 25,
+      "constraints": [
+        {
+          "no": 0,
+          "cardinality": 1,
+          "utility": 152,
+          "minimum": {
+            "0": 0
+          },
+          "maximum": {
+            "0": 9
+          }
+        },
+        {
+          "no": 1,
+          "cardinality": 1,
+          "utility": 100,
+          "minimum": {
+            "2": 1
+          },
+          "maximum": {
+            "2": 9
+          }
+        },
+        {
+          "no": 2,
+          "cardinality": 1,
+          "utility": 111,
+          "minimum": {
+            "1": 0
+          },
+          "maximum": {
+            "1": 9
+          }
+        },
+        {
+          "no": 3,
+          "cardinality": 1,
+          "utility": 152,
+          "minimum": {
+            "1": 1
+          },
+          "maximum": {
+            "1": 3
+          }
+        },
+        {
+          "no": 4,
+          "cardinality": 1,
+          "utility": 197,
+          "minimum": {
+            "0": 0
+          },
+          "maximum": {
+            "0": 8
+          }
+        },
+        {
+          "no": 5,
+          "cardinality": 1,
+          "utility": 146,
+          "minimum": {
+            "2": 0
+          },
+          "maximum": {
+            "2": 9
+          }
+        },
+        {
+          "no": 6,
+          "cardinality": 2,
+          "utility": 183,
+          "minimum": {
+            "1": 0,
+            "2": 4
+          },
+          "maximum": {
+            "1": 9,
+            "2": 9
+          }
+        },
+        {
+          "no": 7,
+          "cardinality": 2,
+          "utility": 254,
+          "minimum": {
+            "1": 0,
+            "2": 0
+          },
+          "maximum": {
+            "1": 9,
+            "2": 9
+          }
+        },
+        {
+          "no": 8,
+          "cardinality": 2,
+          "utility": 273,
+          "minimum": {
+            "1": 0,
+            "2": 1
+          },
+          "maximum": {
+            "1": 8,
+            "2": 9
+          }
+        },
+        {
+          "no": 9,
+          "cardinality": 2,
+          "utility": 107,
+          "minimum": {
+            "1": 0,
+            "2": 0
+          },
+          "maximum": {
+            "1": 2,
+            "2": 9
+          }
+        },
+        {
+          "no": 10,
+          "cardinality": 2,
+          "utility": 191,
+          "minimum": {
+            "0": 6,
+            "2": 4
+          },
+          "maximum": {
+            "0": 8,
+            "2": 9
+          }
+        },
+        {
+          "no": 11,
+          "cardinality": 2,
+          "utility": 287,
+          "minimum": {
+            "1": 0,
+            "2": 4
+          },
+          "maximum": {
+            "1": 9,
+            "2": 9
+          }
+        },
+        {
+          "no": 12,
+          "cardinality": 2,
+          "utility": 105,
+          "minimum": {
+            "0": 3,
+            "1": 0
+          },
+          "maximum": {
+            "0": 9,
+            "1": 3
+          }
+        },
+        {
+          "no": 13,
+          "cardinality": 2,
+          "utility": 106,
+          "minimum": {
+            "1": 0,
+            "2": 0
+          },
+          "maximum": {
+            "1": 3,
+            "2": 9
+          }
+        },
+        {
+          "no": 14,
+          "cardinality": 2,
+          "utility": 237,
+          "minimum": {
+            "0": 0,
+            "1": 0
+          },
+          "maximum": {
+            "0": 9,
+            "1": 8
+          }
+        },
+        {
+          "no": 15,
+          "cardinality": 2,
+          "utility": 196,
+          "minimum": {
+            "1": 0,
+            "2": 0
+          },
+          "maximum": {
+            "1": 8,
+            "2": 9
+          }
+        },
+        {
+          "no": 16,
+          "cardinality": 3,
+          "utility": 137,
+          "minimum": {
+            "0": 0,
+            "1": 0,
+            "2": 0
+          },
+          "maximum": {
+            "0": 9,
+            "1": 7,
+            "2": 9
+          }
+        },
+        {
+          "no": 17,
+          "cardinality": 3,
+          "utility": 376,
+          "minimum": {
+            "0": 3,
+            "1": 0,
+            "2": 3
+          },
+          "maximum": {
+            "0": 9,
+            "1": 6,
+            "2": 9
+          }
+        },
+        {
+          "no": 18,
+          "cardinality": 3,
+          "utility": 287,
+          "minimum": {
+            "0": 0,
+            "1": 0,
+            "2": 0
+          },
+          "maximum": {
+            "0": 9,
+            "1": 9,
+            "2": 7
+          }
+        },
+        {
+          "no": 19,
+          "cardinality": 3,
+          "utility": 259,
+          "minimum": {
+            "0": 0,
+            "1": 6,
+            "2": 0
+          },
+          "maximum": {
+            "0": 9,
+            "1": 9,
+            "2": 9
+          }
+        },
+        {
+          "no": 20,
+          "cardinality": 3,
+          "utility": 150,
+          "minimum": {
+            "0": 3,
+            "1": 0,
+            "2": 0
+          },
+          "maximum": {
+            "0": 9,
+            "1": 3,
+            "2": 9
+          }
+        },
+        {
+          "no": 21,
+          "cardinality": 3,
+          "utility": 233,
+          "minimum": {
+            "0": 3,
+            "1": 0,
+            "2": 5
+          },
+          "maximum": {
+            "0": 9,
+            "1": 9,
+            "2": 9
+          }
+        }
+      ]
+    }
+  ]
+}
